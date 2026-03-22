@@ -5,8 +5,8 @@ description: |
   完整语音交互链路：接收用户语音 → ASR 转文字 → LLM 处理 → TTS 转语音 → 通过飞书插件发送语音消息。
   当用户要求"语音回复/说给我听"时，只回复飞书语音消息（audio 气泡），不回复文本、不回复文件、只回复语音消息。
 usage:
-  - 语音识别（ASR）: python scripts/volc_voice.py asr <audio_path>
-  - 语音合成（TTS）: python scripts/feishu_voice.py speak <text> [output_path] [reply_to_message_id]
+  - asr: python scripts/volc_voice.py asr <audio_path>
+  - tts: python scripts/feishu_voice.py speak <text> [output_path] [reply_to_message_id]
 parameters:
   asr:
     audio_path:
